@@ -1,0 +1,747 @@
+0,feature_scores
+LORFL: Longest ORF length,0.000000
+ORFCo: ORF coverage,0.000000
+ORFIn: ORF integrity,0.000000
+ORFFS: ORF frame score,0.000000
+ORFEA: Entropy density A on ORF,0.000000
+ORFEC: Entropy density C on ORF,0.000000
+ORFED: Entropy density D on ORF,0.000000
+ORFEE: Entropy density E on ORF,0.000000
+ORFEF: Entropy density F on ORF,0.000000
+ORFEG: Entropy density G on ORF,0.000000
+ORFEH: Entropy density H on ORF,0.000000
+ORFEI: Entropy density I on ORF,0.000000
+ORFEK: Entropy density K on ORF,0.000000
+ORFEL: Entropy density L on ORF,0.000000
+ORFEM: Entropy density M on ORF,0.000000
+ORFEN: Entropy density N on ORF,0.000000
+ORFEP: Entropy density P on ORF,0.000000
+ORFEQ: Entropy density Q on ORF,0.000000
+ORFER: Entropy density R on ORF,0.000000
+ORFES: Entropy density S on ORF,0.000000
+ORFET: Entropy density T on ORF,0.000000
+ORFEV: Entropy density V on ORF,0.000000
+ORFEW: Entropy density W on ORF,0.000000
+ORFEY: Entropy density Y on ORF,0.000000
+EucDist.LNC_orf,1.941848
+EucDist.PCT_orf,0.000000
+EucDist.Ratio_orf,0.000000
+LogDist.LNC_orf,0.000000
+LogDist.PCT_orf,0.000000
+LogDist.Ratio_orf,0.000000
+Hexamer.Score_orf,0.000000
+TraEA: Entropy density A on transcript,0.000000
+TraEC: Entropy density C on transcript,1.520945
+TraED: Entropy density D on transcript,0.000000
+TraEE: Entropy density E on transcript,0.000000
+TraEF: Entropy density F on transcript,0.000000
+TraEG: Entropy density G on transcript,0.000000
+TraEH: Entropy density H on transcript,0.000000
+TraEI: Entropy density I on transcript,0.000000
+TraEK: Entropy density K on transcript,0.000000
+TraEL: Entropy density L on transcript,0.000000
+TraEM: Entropy density M on transcript,0.000000
+TraEN: Entropy density N on transcript,0.000000
+TraEP: Entropy density P on transcript,0.000000
+TraEQ: Entropy density Q on transcript,0.000000
+TraER: Entropy density R on transcript,0.000000
+TraES: Entropy density S on transcript,0.000000
+TraET: Entropy density T on transcript,0.000000
+TraEV: Entropy density V on transcript,0.000000
+TraEW: Entropy density W on transcript,0.000000
+TraEY: Entropy density Y on transcript,0.000000
+ComRA: Composition of A,0.000000
+ComRT: Composition of T,0.000000
+ComRG: Composition of G,0.000000
+ComRC: Composition of C,0.000000
+TraAT: Transition between A and T,0.000000
+TraAG: Transition between A and G,0.000000
+TraAC: Transition between A and C,0.000000
+TraTG: Transition between T and G,0.000000
+TraTC: Transition between T and C,0.000000
+TraGC: Transition between G and C,2.855560
+DPRA0: Distribution of 0.00A,2.603363
+DPRA1: Distribution of 0.25A,0.000000
+DPRA2: Distribution of 0.50A,1.801813
+DPRA3: Distribution of 0.75A,0.000000
+DPRA4: Distribution of 1.00A,0.000000
+DPRT0: Distribution of 0.00T,0.000000
+DPRT1: Distribution of 0.25T,0.000000
+DPRT2: Distribution of 0.50T,0.000000
+DPRT3: Distribution of 0.75T,0.000000
+DPRT4: Distribution of 1.00T,0.000000
+DPRG0: Distribution of 0.00G,0.000000
+DPRG1: Distribution of 0.25G,0.000000
+DPRG2: Distribution of 0.50G,0.000000
+DPRG3: Distribution of 0.75G,0.000000
+DPRG4: Distribution of 1.00G,0.000000
+DPRC0: Distribution of 0.00C,0.000000
+DPRC1: Distribution of 0.25C,0.000000
+DPRC2: Distribution of 0.50C,0.000000
+DPRC3: Distribution of 0.75C,0.000000
+DPRC4: Distribution of 1.00C,0.000000
+A,0.000000
+G,0.000000
+T,0.000000
+C,0.000000
+AA,0.000000
+AG,0.000000
+AT,0.000000
+AC,0.000000
+GA,0.000000
+GG,0.000000
+GT,0.000000
+GC,0.000000
+TA,0.000000
+TG,4.085020
+TT,0.000000
+TC,0.000000
+CA,0.000000
+CG,0.000000
+CT,0.000000
+CC,0.000000
+KMAAA: Transcript k-mer AAA content,0.000000
+KMAAG: Transcript k-mer AAG content,0.000000
+KMAAT: Transcript k-mer AAT content,0.000000
+KMAAC: Transcript k-mer AAC content,0.000000
+KMAGA: Transcript k-mer AGA content,0.000000
+KMAGG: Transcript k-mer AGG content,0.000000
+KMAGT: Transcript k-mer AGT content,0.000000
+KMAGC: Transcript k-mer AGC content,0.000000
+KMATA: Transcript k-mer ATA content,0.000000
+KMATG: Transcript k-mer ATG content,0.000000
+KMATT: Transcript k-mer ATT content,2.372511
+KMATC: Transcript k-mer ATC content,0.000000
+KMACA: Transcript k-mer ACA content,0.000000
+KMACG: Transcript k-mer ACG content,0.000000
+KMACT: Transcript k-mer ACT content,0.000000
+KMACC: Transcript k-mer ACC content,0.000000
+KMGAA: Transcript k-mer GAA content,0.000000
+KMGAG: Transcript k-mer GAG content,0.000000
+KMGAT: Transcript k-mer GAT content,0.000000
+KMGAC: Transcript k-mer GAC content,0.000000
+KMGGA: Transcript k-mer GGA content,0.000000
+KMGGG: Transcript k-mer GGG content,0.000000
+KMGGT: Transcript k-mer GGT content,0.000000
+KMGGC: Transcript k-mer GGC content,0.000000
+KMGTA: Transcript k-mer GTA content,0.000000
+KMGTG: Transcript k-mer GTG content,0.000000
+KMGTT: Transcript k-mer GTT content,0.000000
+KMGTC: Transcript k-mer GTC content,0.000000
+KMGCA: Transcript k-mer GCA content,0.000000
+KMGCG: Transcript k-mer GCG content,0.000000
+KMGCT: Transcript k-mer GCT content,0.000000
+KMGCC: Transcript k-mer GCC content,1.293822
+KMTAA: Transcript k-mer TAA content,0.000000
+KMTAG: Transcript k-mer TAG content,0.000000
+KMTAT: Transcript k-mer TAT content,0.000000
+KMTAC: Transcript k-mer TAC content,0.000000
+KMTGA: Transcript k-mer TGA content,0.000000
+KMTGG: Transcript k-mer TGG content,0.000000
+KMTGT: Transcript k-mer TGT content,0.000000
+KMTGC: Transcript k-mer TGC content,0.000000
+KMTTA: Transcript k-mer TTA content,0.000000
+KMTTG: Transcript k-mer TTG content,0.000000
+KMTTT: Transcript k-mer TTT content,0.000000
+KMTTC: Transcript k-mer TTC content,0.000000
+KMTCA: Transcript k-mer TCA content,0.000000
+KMTCG: Transcript k-mer TCG content,0.000000
+KMTCT: Transcript k-mer TCT content,0.000000
+KMTCC: Transcript k-mer TCC content,0.000000
+KMCAA: Transcript k-mer CAA content,0.000000
+KMCAG: Transcript k-mer CAG content,0.000000
+KMCAT: Transcript k-mer CAT content,0.000000
+KMCAC: Transcript k-mer CAC content,0.000000
+KMCGA: Transcript k-mer CGA content,0.000000
+KMCGG: Transcript k-mer CGG content,0.000000
+KMCGT: Transcript k-mer CGT content,0.000000
+KMCGC: Transcript k-mer CGC content,0.000000
+KMCTA: Transcript k-mer CTA content,0.000000
+KMCTG: Transcript k-mer CTG content,0.000000
+KMCTT: Transcript k-mer CTT content,0.000000
+KMCTC: Transcript k-mer CTC content,1.987029
+KMCCA: Transcript k-mer CCA content,0.000000
+KMCCG: Transcript k-mer CCG content,2.205309
+KMCCT: Transcript k-mer CCT content,0.000000
+KMCCC: Transcript k-mer CCC content,0.000000
+FickS: Fickett score,3.798457
+SCCou: Stop codon count,0.000000
+SCFre: Stop codon frequency,0.000000
+SCCFS: Stop codon count frame score,0.000000
+SCFFS: Stop codon frequency frame score,0.000000
+ProII: Pseudo protein instability index,0.000000
+ProPI: Pseudo protein isoelectric point,0.000000
+ProAH: Pseudo protein average hydropathy,2.236166
+ProMW: Pseudo protein molecular weight,0.000000
+PPMFS: Pseudo protein PI-MW frame score,6.293991
+GCCoW: GC content of whole sequence,9.776989
+GCCo1: GC content of 1st position of codons,0.000000
+GCCo2: GC content of 2nd position of codons,0.000000
+GCCo3: GC content of 3rd position of codons,0.000000
+GCC1V: GCCo1 variance frame score,0.000000
+GCC2V: GCCo2 variance frame score,0.000000
+GCC3V: GCCo3 variance frame score,0.000000
+ABST1: Dinucleotide auto covariance of lag1 on BST,0.000000
+APID1: Dinucleotide auto covariance of lag1 on PID,0.000000
+ABDT1: Dinucleotide auto covariance of lag1 on BDT,0.000000
+ADGC1: Dinucleotide auto covariance of lag1 on DGC,0.000000
+AAPH1: Dinucleotide auto covariance of lag1 on APH,0.000000
+APTW1: Dinucleotide auto covariance of lag1 on PTW,0.000000
+ADST1: Dinucleotide auto covariance of lag1 on DST,0.000000
+ADTB1: Dinucleotide auto covariance of lag1 on DTB,0.000000
+ADDT1: Dinucleotide auto covariance of lag1 on DDT,1.811387
+ABDS1: Dinucleotide auto covariance of lag1 on BDS,0.000000
+APDT1: Dinucleotide auto covariance of lag1 on PDT,0.000000
+ASEZ1: Dinucleotide auto covariance of lag1 on SEZ,0.000000
+AABA1: Dinucleotide auto covariance of lag1 on ABA,0.000000
+ABDG1: Dinucleotide auto covariance of lag1 on BDG,0.000000
+ABDH1: Dinucleotide auto covariance of lag1 on BDH,0.753959
+ABLS1: Dinucleotide auto covariance of lag1 on BLS,0.000000
+AETI1: Dinucleotide auto covariance of lag1 on ETI,0.000000
+AHTF1: Dinucleotide auto covariance of lag1 on HTF,0.000000
+AHCT1: Dinucleotide auto covariance of lag1 on HCT,0.000000
+AIBA1: Dinucleotide auto covariance of lag1 on IBA,0.000000
+ALBZ1: Dinucleotide auto covariance of lag1 on LBZ,0.000000
+APIA1: Dinucleotide auto covariance of lag1 on PIA,0.000000
+ASDG1: Dinucleotide auto covariance of lag1 on SDG,0.000000
+ASDH1: Dinucleotide auto covariance of lag1 on SDH,0.000000
+ASDS1: Dinucleotide auto covariance of lag1 on SDS,0.000000
+ASFB1: Dinucleotide auto covariance of lag1 on SFB,0.000000
+ASTB1: Dinucleotide auto covariance of lag1 on STB,0.000000
+ASKE1: Dinucleotide auto covariance of lag1 on SKE,0.000000
+ASMG1: Dinucleotide auto covariance of lag1 on SMG,0.000000
+ASMH1: Dinucleotide auto covariance of lag1 on SMH,0.000000
+ASMS1: Dinucleotide auto covariance of lag1 on SMS,0.000000
+AWCI1: Dinucleotide auto covariance of lag1 on WCI,0.000000
+ATWI1: Dinucleotide auto covariance of lag1 on TWI,0.000000
+ATIL1: Dinucleotide auto covariance of lag1 on TIL,0.000000
+AROL1: Dinucleotide auto covariance of lag1 on ROL,0.000000
+ASHI1: Dinucleotide auto covariance of lag1 on SHI,0.000000
+ASLI1: Dinucleotide auto covariance of lag1 on SLI,0.000000
+ARIS1: Dinucleotide auto covariance of lag1 on RIS,0.000000
+ABST2: Dinucleotide auto covariance of lag2 on BST,0.000000
+APID2: Dinucleotide auto covariance of lag2 on PID,0.000000
+ABDT2: Dinucleotide auto covariance of lag2 on BDT,0.000000
+ADGC2: Dinucleotide auto covariance of lag2 on DGC,0.000000
+AAPH2: Dinucleotide auto covariance of lag2 on APH,0.000000
+APTW2: Dinucleotide auto covariance of lag2 on PTW,0.000000
+ADST2: Dinucleotide auto covariance of lag2 on DST,0.000000
+ADTB2: Dinucleotide auto covariance of lag2 on DTB,0.000000
+ADDT2: Dinucleotide auto covariance of lag2 on DDT,0.000000
+ABDS2: Dinucleotide auto covariance of lag2 on BDS,0.000000
+APDT2: Dinucleotide auto covariance of lag2 on PDT,0.000000
+ASEZ2: Dinucleotide auto covariance of lag2 on SEZ,0.000000
+AABA2: Dinucleotide auto covariance of lag2 on ABA,0.000000
+ABDG2: Dinucleotide auto covariance of lag2 on BDG,0.000000
+ABDH2: Dinucleotide auto covariance of lag2 on BDH,0.000000
+ABLS2: Dinucleotide auto covariance of lag2 on BLS,0.000000
+AETI2: Dinucleotide auto covariance of lag2 on ETI,0.000000
+AHTF2: Dinucleotide auto covariance of lag2 on HTF,0.000000
+AHCT2: Dinucleotide auto covariance of lag2 on HCT,0.000000
+AIBA2: Dinucleotide auto covariance of lag2 on IBA,0.000000
+ALBZ2: Dinucleotide auto covariance of lag2 on LBZ,0.000000
+APIA2: Dinucleotide auto covariance of lag2 on PIA,0.000000
+ASDG2: Dinucleotide auto covariance of lag2 on SDG,0.000000
+ASDH2: Dinucleotide auto covariance of lag2 on SDH,0.000000
+ASDS2: Dinucleotide auto covariance of lag2 on SDS,0.000000
+ASFB2: Dinucleotide auto covariance of lag2 on SFB,0.000000
+ASTB2: Dinucleotide auto covariance of lag2 on STB,0.000000
+ASKE2: Dinucleotide auto covariance of lag2 on SKE,0.000000
+ASMG2: Dinucleotide auto covariance of lag2 on SMG,0.000000
+ASMH2: Dinucleotide auto covariance of lag2 on SMH,0.000000
+ASMS2: Dinucleotide auto covariance of lag2 on SMS,0.000000
+AWCI2: Dinucleotide auto covariance of lag2 on WCI,0.000000
+ATWI2: Dinucleotide auto covariance of lag2 on TWI,3.711645
+ATIL2: Dinucleotide auto covariance of lag2 on TIL,1.791032
+AROL2: Dinucleotide auto covariance of lag2 on ROL,0.000000
+ASHI2: Dinucleotide auto covariance of lag2 on SHI,0.000000
+ASLI2: Dinucleotide auto covariance of lag2 on SLI,0.000000
+ARIS2: Dinucleotide auto covariance of lag2 on RIS,0.000000
+CC101: Cross covariance of lag1 on PID-BDS,0.000000
+CC102: Cross covariance of lag1 on PID-ETI,0.000000
+CC103: Cross covariance of lag1 on PID-SKE,0.000000
+CC104: Cross covariance of lag1 on PID-WCI,0.000000
+CC105: Cross covariance of lag1 on PID-SLI,0.000000
+CC106: Cross covariance of lag1 on BDS-PID,0.000000
+CC107: Cross covariance of lag1 on BDS-ETI,0.000000
+CC108: Cross covariance of lag1 on BDS-SKE,0.000000
+CC109: Cross covariance of lag1 on BDS-WCI,0.000000
+CC110: Cross covariance of lag1 on BDS-SLI,2.235450
+CC111: Cross covariance of lag1 on ETI-PID,0.000000
+CC112: Cross covariance of lag1 on ETI-BDS,0.000000
+CC113: Cross covariance of lag1 on ETI-SKE,0.000000
+CC114: Cross covariance of lag1 on ETI-WCI,0.000000
+CC115: Cross covariance of lag1 on ETI-SLI,0.000000
+CC116: Cross covariance of lag1 on SKE-PID,0.000000
+CC117: Cross covariance of lag1 on SKE-BDS,0.000000
+CC118: Cross covariance of lag1 on SKE-ETI,1.536747
+CC119: Cross covariance of lag1 on SKE-WCI,0.000000
+CC120: Cross covariance of lag1 on SKE-SLI,0.000000
+CC121: Cross covariance of lag1 on WCI-PID,0.000000
+CC122: Cross covariance of lag1 on WCI-BDS,0.000000
+CC123: Cross covariance of lag1 on WCI-ETI,0.000000
+CC124: Cross covariance of lag1 on WCI-SKE,0.000000
+CC125: Cross covariance of lag1 on WCI-SLI,1.156856
+CC126: Cross covariance of lag1 on SLI-PID,0.000000
+CC127: Cross covariance of lag1 on SLI-BDS,0.000000
+CC128: Cross covariance of lag1 on SLI-ETI,0.944144
+CC129: Cross covariance of lag1 on SLI-SKE,1.299842
+CC130: Cross covariance of lag1 on SLI-WCI,0.000000
+CC201: Cross covariance of lag2 on PID-BDS,0.000000
+CC202: Cross covariance of lag2 on PID-ETI,0.000000
+CC203: Cross covariance of lag2 on PID-SKE,0.000000
+CC204: Cross covariance of lag2 on PID-WCI,0.000000
+CC205: Cross covariance of lag2 on PID-SLI,0.000000
+CC206: Cross covariance of lag2 on BDS-PID,0.000000
+CC207: Cross covariance of lag2 on BDS-ETI,0.000000
+CC208: Cross covariance of lag2 on BDS-SKE,0.000000
+CC209: Cross covariance of lag2 on BDS-WCI,0.000000
+CC210: Cross covariance of lag2 on BDS-SLI,0.000000
+CC211: Cross covariance of lag2 on ETI-PID,0.000000
+CC212: Cross covariance of lag2 on ETI-BDS,0.000000
+CC213: Cross covariance of lag2 on ETI-SKE,1.633306
+CC214: Cross covariance of lag2 on ETI-WCI,0.000000
+CC215: Cross covariance of lag2 on ETI-SLI,0.000000
+CC216: Cross covariance of lag2 on SKE-PID,0.000000
+CC217: Cross covariance of lag2 on SKE-BDS,0.000000
+CC218: Cross covariance of lag2 on SKE-ETI,0.000000
+CC219: Cross covariance of lag2 on SKE-WCI,0.000000
+CC220: Cross covariance of lag2 on SKE-SLI,0.000000
+CC221: Cross covariance of lag2 on WCI-PID,0.000000
+CC222: Cross covariance of lag2 on WCI-BDS,0.000000
+CC223: Cross covariance of lag2 on WCI-ETI,0.000000
+CC224: Cross covariance of lag2 on WCI-SKE,0.000000
+CC225: Cross covariance of lag2 on WCI-SLI,0.000000
+CC226: Cross covariance of lag2 on SLI-PID,0.000000
+CC227: Cross covariance of lag2 on SLI-BDS,0.000000
+CC228: Cross covariance of lag2 on SLI-ETI,0.000000
+CC229: Cross covariance of lag2 on SLI-SKE,0.000000
+CC230: Cross covariance of lag2 on SLI-WCI,0.000000
+PCDAA: Parallel correlation PseDN composition of AA,0.000000
+PCDAT: Parallel correlation PseDN composition of AT,0.000000
+PCDAC: Parallel correlation PseDN composition of AC,0.000000
+PCDAG: Parallel correlation PseDN composition of AG,0.000000
+PCDTA: Parallel correlation PseDN composition of TA,0.000000
+PCDTT: Parallel correlation PseDN composition of TT,0.000000
+PCDTC: Parallel correlation PseDN composition of TC,0.000000
+PCDTG: Parallel correlation PseDN composition of TG,0.000000
+PCDCA: Parallel correlation PseDN composition of CA,0.000000
+PCDCT: Parallel correlation PseDN composition of CT,0.000000
+PCDCC: Parallel correlation PseDN composition of CC,0.000000
+PCDCG: Parallel correlation PseDN composition of CG,0.000000
+PCDGA: Parallel correlation PseDN composition of GA,0.000000
+PCDGT: Parallel correlation PseDN composition of GT,0.000000
+PCDGC: Parallel correlation PseDN composition of GC,0.000000
+PCDGG: Parallel correlation PseDN composition of GG,0.000000
+PCDl1: Parallel correlation PseDN composition of lamda1,0.000000
+PCDl2: Parallel correlation PseDN composition of lamda2,0.000000
+SCDAA: Series correlation PseDN composition of AA,0.000000
+SCDAT: Series correlation PseDN composition of AT,0.000000
+SCDAC: Series correlation PseDN composition of AC,0.000000
+SCDAG: Series correlation PseDN composition of AG,0.000000
+SCDTA: Series correlation PseDN composition of TA,0.000000
+SCDTT: Series correlation PseDN composition of TT,0.000000
+SCDTC: Series correlation PseDN composition of TC,0.000000
+SCDTG: Series correlation PseDN composition of TG,0.000000
+SCDCA: Series correlation PseDN composition of CA,0.000000
+SCDCT: Series correlation PseDN composition of CT,0.000000
+SCDCC: Series correlation PseDN composition of CC,0.000000
+SCDCG: Series correlation PseDN composition of CG,0.000000
+SCDGA: Series correlation PseDN composition of GA,0.000000
+SCDGT: Series correlation PseDN composition of GT,0.000000
+SCDGC: Series correlation PseDN composition of GC,0.000000
+SCDGG: Series correlation PseDN composition of GG,0.000000
+L1PID: Series correlation PseDN composition of lamda1-PID,0.000000
+L1BDS: Series correlation PseDN composition of lamda1-BDS,0.000000
+L1ETI: Series correlation PseDN composition of lamda1-ETI,0.000000
+L1SKE: Series correlation PseDN composition of lamda1-SKE,0.000000
+L1WCI: Series correlation PseDN composition of lamda1-WCI,0.000000
+L1SLI: Series correlation PseDN composition of lamda1-SLI,0.000000
+L2PID: Series correlation PseDN composition of lamda2-PID,0.000000
+L2BDS: Series correlation PseDN composition of lamda2-BDS,0.000000
+L2ETI: Series correlation PseDN composition of lamda2-ETI,0.000000
+L2SKE: Series correlation PseDN composition of lamda2-SKE,0.000000
+L2WCI: Series correlation PseDN composition of lamda2-WCI,0.000000
+L2SLI: Series correlation PseDN composition of lamda2-SLI,0.000000
+SLDLD: Structural logarithm distance to lncRNA of acguD,0.000000
+SLDPD: Structural logarithm distance to pcRNA of acguD,0.000000
+SLDRD: Structural logarithm distance acguD ratio,0.000000
+SLDLN: Structural logarithm distance to lncRNA of acguACGU,6.755217
+SLDPN: Structural logarithm distance to pcRNA of acguACGU,0.000000
+SLDRN: Structural logarithm distance acguACGU ratio,0.000000
+SDMFE: Secondary structural minimum free energy,0.000000
+SFPUS: Secondary structural UP frequency paired-unpaired,0.000000
+EipSP: Electron-ion interaction pseudopotential signal peak,0.000000
+EipAP: Electron-ion interaction pseudopotential average power,11.748364
+EiSNR: Electron-ion interaction pseudopotential signal/noise ratio,0.000000
+EiPS0: Electron-ion interaction pseudopotential spectrum 0,2.232315
+EiPS1: Electron-ion interaction pseudopotential spectrum 0.25,4.327168
+EiPS2: Electron-ion interaction pseudopotential spectrum 0.5,4.142122
+EiPS3: Electron-ion interaction pseudopotential spectrum 0.75,3.186586
+EiPS4: Electron-ion interaction pseudopotential spectrum 1,0.000000
+LFICA: Lipoaffinity index composition of A,0.000000
+LFIAB: Lipoaffinity index transition between A and B,0.000000
+LFIA0: Lipoaffinity index distribution of 0.00A,0.000000
+LFIA1: Lipoaffinity index distribution of 0.25A,0.000000
+LFIA2: Lipoaffinity index distribution of 0.50A,0.000000
+LFIA3: Lipoaffinity index distribution of 0.75A,0.000000
+LFIA4: Lipoaffinity index distribution of 1.00A,0.000000
+LFIAB: Lipoaffinity index_3 transition between A and B,0.000000
+LFIAC: Lipoaffinity index_3 transition between A and C,0.000000
+LFI: Lipoaffinity index0,0.000000
+LFI: Lipoaffinity index00,0.000000
+LFI: Lipoaffinity index01,0.000000
+LFI: Lipoaffinity index10,0.000000
+LFI: Lipoaffinity index_301,0.000000
+LFI: Lipoaffinity index_302,0.000000
+LFI: Lipoaffinity index_310,0.000000
+LFI: Lipoaffinity index_320,0.000000
+LFI: Lipoaffinity index000,0.000000
+LFI: Lipoaffinity index001,0.000000
+LFI: Lipoaffinity index010,0.000000
+LFI: Lipoaffinity index011,0.000000
+LFI: Lipoaffinity index100,0.000000
+LFI: Lipoaffinity index101,0.000000
+LFI: Lipoaffinity index110,0.000000
+LFI: Lipoaffinity index_3001,0.000000
+LFI: Lipoaffinity index_3002,5.689812
+LFI: Lipoaffinity index_3010,0.000000
+LFI: Lipoaffinity index_3011,0.000000
+LFI: Lipoaffinity index_3012,0.000000
+LFI: Lipoaffinity index_3020,0.000000
+LFI: Lipoaffinity index_3021,0.000000
+LFI: Lipoaffinity index_3022,0.000000
+LFI: Lipoaffinity index_3100,0.000000
+LFI: Lipoaffinity index_3101,0.000000
+LFI: Lipoaffinity index_3102,0.000000
+LFI: Lipoaffinity index_3110,0.000000
+LFI: Lipoaffinity index_3120,0.000000
+LFI: Lipoaffinity index_3200,1.922412
+LFI: Lipoaffinity index_3201,0.000000
+LFI: Lipoaffinity index_3202,0.000000
+LFI: Lipoaffinity index_3210,0.000000
+LFI: Lipoaffinity index_3220,0.000000
+HPCCA: Gas-hexadecane PC composition of A,0.000000
+HPCAB: Gas-hexadecane PC transition between A and B,0.000000
+HPCA0: Gas-hexadecane PC distribution of 0.00A,25.157543
+HPCA1: Gas-hexadecane PC distribution of 0.25A,0.000000
+HPCA2: Gas-hexadecane PC distribution of 0.50A,0.000000
+HPCA3: Gas-hexadecane PC distribution of 0.75A,0.000000
+HPCA4: Gas-hexadecane PC distribution of 1.00A,0.000000
+HPCAB: Gas-hexadecane PC_3 transition between A and B,0.000000
+HPCAC: Gas-hexadecane PC_3 transition between A and C,4.355717
+HPC: Gas-hexadecane PC0,0.000000
+HPC: Gas-hexadecane PC00,0.000000
+HPC: Gas-hexadecane PC01,0.000000
+HPC: Gas-hexadecane PC10,0.000000
+HPC: Gas-hexadecane PC_301,0.000000
+HPC: Gas-hexadecane PC_302,2.765665
+HPC: Gas-hexadecane PC_310,0.000000
+HPC: Gas-hexadecane PC_320,0.000000
+HPC: Gas-hexadecane PC000,1.720125
+HPC: Gas-hexadecane PC001,0.000000
+HPC: Gas-hexadecane PC010,0.000000
+HPC: Gas-hexadecane PC011,3.189542
+HPC: Gas-hexadecane PC100,0.000000
+HPC: Gas-hexadecane PC101,0.000000
+HPC: Gas-hexadecane PC110,0.000000
+HPC: Gas-hexadecane PC_3001,0.000000
+HPC: Gas-hexadecane PC_3002,0.000000
+HPC: Gas-hexadecane PC_3010,2.395355
+HPC: Gas-hexadecane PC_3011,0.000000
+HPC: Gas-hexadecane PC_3012,0.000000
+HPC: Gas-hexadecane PC_3020,0.000000
+HPC: Gas-hexadecane PC_3021,0.000000
+HPC: Gas-hexadecane PC_3022,0.000000
+HPC: Gas-hexadecane PC_3100,0.000000
+HPC: Gas-hexadecane PC_3101,0.000000
+HPC: Gas-hexadecane PC_3102,0.000000
+HPC: Gas-hexadecane PC_3110,0.000000
+HPC: Gas-hexadecane PC_3120,1.677895
+HPC: Gas-hexadecane PC_3200,0.000000
+HPC: Gas-hexadecane PC_3201,0.000000
+HPC: Gas-hexadecane PC_3202,0.000000
+HPC: Gas-hexadecane PC_3210,0.000000
+HPC: Gas-hexadecane PC_3220,0.000000
+MReCA: Molar refractivity composition of A,0.834267
+MReCB: Molar refractivity composition of B,0.000000
+MReAB: Molar refractivity transition between A and B,0.000000
+MReA0: Molar refractivity distribution of 0.00A,5.785696
+MReA1: Molar refractivity distribution of 0.25A,0.000000
+MReA2: Molar refractivity distribution of 0.50A,0.000000
+MReA3: Molar refractivity distribution of 0.75A,0.000000
+MReA4: Molar refractivity distribution of 1.00A,0.000000
+MReB0: Molar refractivity distribution of 0.00B,6.545069
+MReB1: Molar refractivity distribution of 0.25B,0.000000
+MReB2: Molar refractivity distribution of 0.50B,0.000000
+MReB3: Molar refractivity distribution of 0.75B,0.000000
+MReB4: Molar refractivity distribution of 1.00B,0.000000
+MRe: Molar refractivity0,0.000000
+MRe: Molar refractivity1,0.000000
+MRe: Molar refractivity00,0.000000
+MRe: Molar refractivity01,0.000000
+MRe: Molar refractivity10,0.000000
+MRe: Molar refractivity11,2.144717
+MRe: Molar refractivity000,0.000000
+MRe: Molar refractivity001,0.000000
+MRe: Molar refractivity010,0.000000
+MRe: Molar refractivity011,0.000000
+MRe: Molar refractivity100,0.000000
+MRe: Molar refractivity101,0.000000
+MRe: Molar refractivity110,0.000000
+MRe: Molar refractivity111,0.000000
+SHDCA: Strong H-Bond donors composition of A,0.000000
+SHDAB: Strong H-Bond donors transition between A and B,0.000000
+SHDA0: Strong H-Bond donors distribution of 0.00A,12.526046
+SHDA1: Strong H-Bond donors distribution of 0.25A,0.000000
+SHDA2: Strong H-Bond donors distribution of 0.50A,5.932893
+SHDA3: Strong H-Bond donors distribution of 0.75A,0.000000
+SHDA4: Strong H-Bond donors distribution of 1.00A,0.000000
+MLFCA: Linear free energy composition of A,11.539642
+MLFCB: Linear free energy composition of B,4.435680
+MLFAB: Linear free energy transition between A and B,0.000000
+MLFA0: Linear free energy distribution of 0.00A,8.165765
+MLFA1: Linear free energy distribution of 0.25A,4.507894
+MLFA2: Linear free energy distribution of 0.50A,0.000000
+MLFA3: Linear free energy distribution of 0.75A,0.000000
+MLFA4: Linear free energy distribution of 1.00A,0.000000
+MLFB0: Linear free energy distribution of 0.00B,11.382919
+MLFB1: Linear free energy distribution of 0.25B,3.692258
+MLFB2: Linear free energy distribution of 0.50B,0.752363
+MLFB3: Linear free energy distribution of 0.75B,0.000000
+MLFB4: Linear free energy distribution of 1.00B,0.000000
+SHAAB: Strong H-Bond acceptors_3 transition between A and B,0.000000
+SHAAC: Strong H-Bond acceptors_3 transition between A and C,2.500149
+PHBAB: Potential Hydrogen Bonds_3 transition between A and B,1.153953
+PHBAC: Potential Hydrogen Bonds_3 transition between A and C,0.000000
+SHD: Strong H-Bond donors0,0.000000
+MLF: Linear free energy0,0.000000
+MLF: Linear free energy1,0.000000
+SHD: Strong H-Bond donors00,0.000000
+SHD: Strong H-Bond donors01,0.000000
+SHD: Strong H-Bond donors10,0.000000
+MLF: Linear free energy00,0.000000
+MLF: Linear free energy01,0.000000
+MLF: Linear free energy10,0.000000
+MLF: Linear free energy11,8.136029
+SHA: Strong H-Bond acceptors_301,0.000000
+SHA: Strong H-Bond acceptors_302,0.000000
+SHA: Strong H-Bond acceptors_310,0.000000
+SHA: Strong H-Bond acceptors_320,0.000000
+PHB: Potential Hydrogen Bonds_301,0.000000
+PHB: Potential Hydrogen Bonds_302,0.000000
+PHB: Potential Hydrogen Bonds_310,0.000000
+PHB: Potential Hydrogen Bonds_320,0.000000
+SHD: Strong H-Bond donors000,0.000000
+SHD: Strong H-Bond donors001,0.000000
+SHD: Strong H-Bond donors010,0.000000
+SHD: Strong H-Bond donors011,0.000000
+SHD: Strong H-Bond donors100,3.828358
+SHD: Strong H-Bond donors101,0.000000
+SHD: Strong H-Bond donors110,0.000000
+MLF: Linear free energy000,2.029672
+MLF: Linear free energy001,0.000000
+MLF: Linear free energy010,0.000000
+MLF: Linear free energy011,9.112409
+MLF: Linear free energy100,0.000000
+MLF: Linear free energy101,0.000000
+MLF: Linear free energy110,4.981770
+MLF: Linear free energy111,0.000000
+SHA: Strong H-Bond acceptors_3001,0.000000
+SHA: Strong H-Bond acceptors_3002,0.000000
+SHA: Strong H-Bond acceptors_3010,0.000000
+SHA: Strong H-Bond acceptors_3011,0.000000
+SHA: Strong H-Bond acceptors_3012,0.000000
+SHA: Strong H-Bond acceptors_3020,0.000000
+SHA: Strong H-Bond acceptors_3021,0.000000
+SHA: Strong H-Bond acceptors_3022,0.000000
+SHA: Strong H-Bond acceptors_3100,0.000000
+SHA: Strong H-Bond acceptors_3101,0.000000
+SHA: Strong H-Bond acceptors_3102,0.000000
+SHA: Strong H-Bond acceptors_3110,0.000000
+SHA: Strong H-Bond acceptors_3120,0.000000
+SHA: Strong H-Bond acceptors_3200,0.000000
+SHA: Strong H-Bond acceptors_3201,0.000000
+SHA: Strong H-Bond acceptors_3202,0.000000
+SHA: Strong H-Bond acceptors_3210,0.000000
+SHA: Strong H-Bond acceptors_3220,0.000000
+PHB: Potential Hydrogen Bonds_3001,0.000000
+PHB: Potential Hydrogen Bonds_3002,0.000000
+PHB: Potential Hydrogen Bonds_3010,0.000000
+PHB: Potential Hydrogen Bonds_3011,0.000000
+PHB: Potential Hydrogen Bonds_3012,0.000000
+PHB: Potential Hydrogen Bonds_3020,1.719342
+PHB: Potential Hydrogen Bonds_3021,0.000000
+PHB: Potential Hydrogen Bonds_3022,0.000000
+PHB: Potential Hydrogen Bonds_3100,0.000000
+PHB: Potential Hydrogen Bonds_3101,0.000000
+PHB: Potential Hydrogen Bonds_3102,0.000000
+PHB: Potential Hydrogen Bonds_3110,0.000000
+PHB: Potential Hydrogen Bonds_3120,0.000000
+PHB: Potential Hydrogen Bonds_3200,0.000000
+PHB: Potential Hydrogen Bonds_3201,0.000000
+PHB: Potential Hydrogen Bonds_3202,0.000000
+PHB: Potential Hydrogen Bonds_3210,0.000000
+PHB: Potential Hydrogen Bonds_3220,0.000000
+PSNCA: Primary or secondary nitrogens composition of A,0.000000
+PSNAB: Primary or secondary nitrogens transition between A and B,0.000000
+PSNA0: Primary or secondary nitrogens distribution of 0.00A,0.000000
+PSNA1: Primary or secondary nitrogens distribution of 0.25A,0.000000
+PSNA2: Primary or secondary nitrogens distribution of 0.50A,0.000000
+PSNA3: Primary or secondary nitrogens distribution of 0.75A,0.000000
+PSNA4: Primary or secondary nitrogens distribution of 1.00A,0.000000
+SLFAB: Sum of path lengths starting from oxygens_3 transition between A and B,0.000000
+SLFAC: Sum of path lengths starting from oxygens_3 transition between A and C,0.000000
+TPSAB: Topological polar surface area_3 transition between A and B,0.000000
+TPSAC: Topological polar surface area_3 transition between A and C,0.000000
+PSN: Primary or secondary nitrogens0,0.000000
+PSN: Primary or secondary nitrogens00,0.000000
+PSN: Primary or secondary nitrogens01,0.000000
+PSN: Primary or secondary nitrogens10,0.000000
+SLF: Sum of path lengths starting from oxygens_301,0.000000
+SLF: Sum of path lengths starting from oxygens_302,0.000000
+SLF: Sum of path lengths starting from oxygens_310,2.450523
+SLF: Sum of path lengths starting from oxygens_320,0.000000
+TPS: Topological polar surface area_301,0.000000
+TPS: Topological polar surface area_302,0.000000
+TPS: Topological polar surface area_310,0.000000
+TPS: Topological polar surface area_320,0.000000
+PSN: Primary or secondary nitrogens000,0.000000
+PSN: Primary or secondary nitrogens001,0.000000
+PSN: Primary or secondary nitrogens010,0.000000
+PSN: Primary or secondary nitrogens011,0.000000
+PSN: Primary or secondary nitrogens100,0.000000
+PSN: Primary or secondary nitrogens101,0.000000
+PSN: Primary or secondary nitrogens110,0.000000
+SLF: Sum of path lengths starting from oxygens_3001,0.000000
+SLF: Sum of path lengths starting from oxygens_3002,0.000000
+SLF: Sum of path lengths starting from oxygens_3010,0.000000
+SLF: Sum of path lengths starting from oxygens_3011,0.000000
+SLF: Sum of path lengths starting from oxygens_3012,0.000000
+SLF: Sum of path lengths starting from oxygens_3020,0.000000
+SLF: Sum of path lengths starting from oxygens_3021,0.000000
+SLF: Sum of path lengths starting from oxygens_3022,0.000000
+SLF: Sum of path lengths starting from oxygens_3100,0.000000
+SLF: Sum of path lengths starting from oxygens_3101,3.838064
+SLF: Sum of path lengths starting from oxygens_3102,0.000000
+SLF: Sum of path lengths starting from oxygens_3110,0.000000
+SLF: Sum of path lengths starting from oxygens_3120,0.000000
+SLF: Sum of path lengths starting from oxygens_3200,1.296494
+SLF: Sum of path lengths starting from oxygens_3201,0.000000
+SLF: Sum of path lengths starting from oxygens_3202,0.000000
+SLF: Sum of path lengths starting from oxygens_3210,0.000000
+SLF: Sum of path lengths starting from oxygens_3220,0.000000
+TPS: Topological polar surface area_3001,0.000000
+TPS: Topological polar surface area_3002,0.000000
+TPS: Topological polar surface area_3010,0.000000
+TPS: Topological polar surface area_3011,0.000000
+TPS: Topological polar surface area_3012,0.000000
+TPS: Topological polar surface area_3020,0.000000
+TPS: Topological polar surface area_3021,0.000000
+TPS: Topological polar surface area_3022,0.000000
+TPS: Topological polar surface area_3100,0.000000
+TPS: Topological polar surface area_3101,0.000000
+TPS: Topological polar surface area_3102,0.000000
+TPS: Topological polar surface area_3110,0.000000
+TPS: Topological polar surface area_3120,0.000000
+TPS: Topological polar surface area_3200,1.117201
+TPS: Topological polar surface area_3201,0.000000
+TPS: Topological polar surface area_3202,0.000000
+TPS: Topological polar surface area_3210,2.782247
+TPS: Topological polar surface area_3220,0.000000
+CNHCA: NH- count composition of A,0.000000
+CNHCB: NH- count composition of B,0.000000
+CNHAB: NH- count transition between A and B,0.000000
+CNHA0: NH- count distribution of 0.00A,0.000000
+CNHA1: NH- count distribution of 0.25A,0.000000
+CNHA2: NH- count distribution of 0.50A,0.000000
+CNHA3: NH- count distribution of 0.75A,0.000000
+CNHA4: NH- count distribution of 1.00A,0.000000
+CNHB0: NH- count distribution of 0.00B,12.291206
+CNHB1: NH- count distribution of 0.25B,0.000000
+CNHB2: NH- count distribution of 0.50B,0.000000
+CNHB3: NH- count distribution of 0.75B,1.638973
+CNHB4: NH- count distribution of 1.00B,0.000000
+CNH: NH- count0,0.000000
+CNH: NH- count1,0.000000
+CNH: NH- count00,0.000000
+CNH: NH- count01,0.000000
+CNH: NH- count10,0.000000
+CNH: NH- count11,0.000000
+CNH: NH- count000,0.000000
+CNH: NH- count001,0.000000
+CNH: NH- count010,1.941125
+CNH: NH- count011,0.000000
+CNH: NH- count100,0.000000
+CNH: NH- count101,0.000000
+CNH: NH- count110,0.000000
+CNH: NH- count111,0.000000
+log2_length_x,0.000000
+overlap_exons,0.000000
+log2_length_exons,0.000000
+relativePOS_exons,0.000000
+log2_dist5prime_exons,1.379917
+log2_dist3prime_exons,0.000000
+overlap_introns,0.000000
+log2_length_introns,2.126601
+relativePOS_introns,0.000000
+log2_dist5prime_introns,0.000000
+log2_dist3prime_introns,0.000000
+overlap_exonicFivePrimeUTR,0.000000
+log2_length_exonicFivePrimeUTR,5.645043
+relativePOS_exonicFivePrimeUTR,0.000000
+log2_dist3prime_exonicFivePrimeUTR,0.000000
+overlap_fullFivePrimeUTR,0.000000
+log2_length_fullFivePrimeUTR,3.150853
+relativePOS_fullFivePrimeUTR,0.000000
+log2_dist5prime_fullFivePrimeUTR,0.000000
+log2_dist3prime_fullFivePrimeUTR,0.000000
+overlap_exonicCDS,0.000000
+log2_length_exonicCDS,0.000000
+relativePOS_exonicCDS,0.000000
+log2_dist3prime_exonicCDS,0.000000
+overlap_fullCDS,0.000000
+log2_length_fullCDS,0.000000
+relativePOS_fullCDS,1.820707
+log2_dist5prime_fullCDS,0.000000
+log2_dist3prime_fullCDS,0.000000
+overlap_exonicThreePrimeUTR,26.884235
+log2_length_exonicThreePrimeUTR,16.849773
+relativePOS_exonicThreePrimeUTR,0.000000
+log2_dist3prime_exonicThreePrimeUTR,0.000000
+overlap_fullThreePrimeUTR,0.000000
+log2_length_fullThreePrimeUTR,0.000000
+relativePOS_fullThreePrimeUTR,0.000000
+log2_dist5prime_fullThreePrimeUTR,0.000000
+log2_dist3prime_fullThreePrimeUTR,0.000000
+overlap_exonicTranscripts,0.000000
+log2_length_exonicTranscripts,0.000000
+relativePOS_exonicTranscripts,5.979375
+log2_dist3prime_exonicTranscripts,64.016502
+overlap_fullTranscripts,0.000000
+log2_length_fullTranscripts,0.000000
+relativePOS_fullTranscripts,5.286128
+log2_dist5prime_fullTranscripts,5.479116
+log2_dist3prime_fullTranscripts,103.902466
+overlap_intronicTranscripts,0.000000
+log2_length_intronicTranscripts,0.000000
+relativePOS_intronicTranscripts,2.710762
+log2_dist3prime_intronicTranscripts,2.002447
+overlap_exonicGenes,0.000000
+log2_length_exonicGenes,0.000000
+relativePOS_exonicGenes,4.826694
+log2_dist3prime_exonicGenes,5.653632
+overlap_fullGenes,0.000000
+log2_length_fullGenes,1.895620
+relativePOS_fullGenes,2.115183
+log2_dist5prime_fullGenes,3.981534
+log2_dist3prime_fullGenes,77.745155
+overlap_promoters,0.000000
+log2_length_promoters,0.000000
+relativePOS_promoters,0.000000
+log2_dist5prime_promoters,0.000000
+log2_dist3prime_promoters,0.000000
+log2_NearestDistToJunction,0.000000
+log2_GeneExonNumber,0.000000
+log2_TxIsoformNumber,0.000000
+meta_tx_topology,0.000000

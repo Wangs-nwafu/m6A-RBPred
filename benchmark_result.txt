@@ -1,0 +1,17 @@
+Dataset	XGBoost_AUC	XGBoost_AUPRC	m6AReader_AUC	m6AReader_AUPRC	DeepFusion_AUC	DeepFusion_AUPRC
+CPSF30-L_full_746_all_all_dataset	0.942	0.947	0.746	0.765	0.789 	0.793 
+CPSF30-L_full_746_DRACH_all_dataset	0.937	0.94	0.741	0.746	0.770 	0.768 
+CPSF30-L_mature_746_all_all_dataset	0.942	0.95	0.908	0.913	0.913 	0.918 
+CPSF30-L_mature_746_DRACH_all_dataset	0.926	0.927	0.899	0.894	0.908 	0.919 
+ECT1_full_746_all_all_dataset	0.888	0.901	0.681	0.676	0.651 	0.647 
+ECT1_full_746_DRACH_all_dataset	0.885	0.896	0.68	0.672	0.688 	0.676 
+ECT1_mature_746_all_all_dataset	0.914	0.916	0.844	0.856	0.876 	0.897 
+ECT1_mature_746_DRACH_all_dataset	0.911	0.919	0.81	0.838	0.863 	0.884 
+ECT2_full_746_all_all_dataset	0.979	0.981	0.862	0.871	0.864 	0.880 
+ECT2_full_746_DRACH_all_dataset	0.961	0.962	0.825	0.835	0.832 	0.844 
+ECT2_mature_746_all_all_dataset	0.967	0.967	0.939	0.939	0.948 	0.948 
+ECT2_mature_746_DRACH_all_dataset	0.959	0.957	0.916	0.92	0.933 	0.938 
+ECT8_full_746_all_all_dataset	0.984	0.984	0.876	0.881	0.886 	0.890 
+ECT8_full_746_DRACH_all_dataset	0.984	0.984	0.867	0.873	0.873 	0.881 
+ECT8_mature_746_all_all_dataset	0.985	0.989	0.968	0.972	0.970 	0.971 
+ECT8_mature_746_DRACH_all_dataset	0.984	0.988	0.96	0.962	0.965 	0.968 
